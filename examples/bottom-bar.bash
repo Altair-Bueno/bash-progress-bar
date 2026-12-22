@@ -1,6 +1,7 @@
 #!/usr/bin/env bash
 
-source "$(dirname "$BASH_SOURCE")/../progress-bar.bash"
+# shellcheck source=SCRIPTDIR/../progress-bar.bash
+source "$(dirname "${BASH_SOURCE[0]}")/../progress-bar.bash"
 
 # Some messages to print. These could be a message log for a program or similar
 declare -ga MESSAGES=(

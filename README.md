@@ -44,7 +44,7 @@ Options:
   -p                    Show percentage at the end of the bar
   -h                    Show this help message
 
-Enviroment
+Environment
     COLUMNS           If set, it will be used to determine the terminal width
 
 stdout:
