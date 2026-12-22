@@ -61,7 +61,9 @@ function progress-bar {
             X) empty_suffix="$OPTARG" ;;
             p) show_percentage=true ;;
             w) bar_width="$OPTARG" ;;
-            h) printf "$PROGRESS_BAR_USAGE_TEMPLATE" "$0" >&2 ; return 1 ;;
+            h)
+                # shellcheck disable=SC2059 # the variable is the format string
+                printf "$PROGRESS_BAR_USAGE_TEMPLATE" "$0" >&2 ; return 1 ;;
             *) return 1 ;;
         esac
     done
